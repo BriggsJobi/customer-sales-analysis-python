@@ -55,7 +55,10 @@ The project followed these steps:
 
 ---
 
+
 ## Project Structure
+
+```
 customer-sales-analysis/
 │
 ├── data/
@@ -63,11 +66,13 @@ customer-sales-analysis/
 │   └── customer_sales_data_dirty.csv
 │
 ├── notebooks/
-│   └── sales_analysis.ipynb
+│   ├── sales_analysis.ipynb
+│   └── requirements.txt
 │
 ├── scripts/
 ├── visuals/
 └── README.md
+```
 
 ---
 
